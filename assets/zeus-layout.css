@@ -1,0 +1,34 @@
+.zeus-page { --space:clamp(24px,4vw,58px); }
+.zeus-page .zeus-mast { display:grid; grid-template-columns:minmax(0,.84fr) minmax(0,1.36fr); gap:var(--space); align-items:center; margin:28px 0 48px; }
+.zeus-page .caseHeader { margin:0; }
+.zeus-page .caseHeader h1 { font-size:clamp(3rem,6vw,5.7rem); }
+.zeus-page .zeus-facility img { width:100%; height:auto; border-radius:4px; }
+.zeus-page figure { margin:0; min-width:0; }
+.zeus-page figcaption { color:var(--muted); font-size:.875rem; line-height:1.45; margin-top:8px; }
+.zeus-page .zeus-overview { display:grid; grid-template-columns:minmax(0,1fr); gap:8px; border-top:1px solid var(--rule); padding:28px 0 32px; }
+.zeus-page .zeus-overview > .case-intro { max-width:none; }
+.zeus-page h2 { font-size:clamp(1.8rem,3.2vw,3rem); line-height:1.04; margin:0 0 12px; }
+.zeus-page h3 { margin:15px 0 5px; font-size:1.22rem; }
+.zeus-page p { max-width:68ch; }
+.zeus-page .zeus-feature { display:grid; grid-template-columns:minmax(0,1.14fr) minmax(0,.86fr); align-items:center; gap:var(--space); background:#f7f8fb; border-top:3px solid var(--accent); padding:clamp(20px,3.5vw,42px); margin:4px 0 42px; }
+.zeus-page .zeus-feature img { max-height:390px; object-fit:contain; }
+.zeus-page .zeus-feature .eyebrow { color:var(--accent); }
+.zeus-page .zeus-feature p:last-child { margin-bottom:0; }
+.zeus-page .zeus-designs { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--space); margin:24px 0 50px; }
+.zeus-page .zeus-designs section { border-top:2px solid var(--amber); padding-top:17px; }
+.zeus-page .zeus-designs section:nth-child(2) { border-color:var(--coral); }
+.zeus-page .zeus-designs h2 { font-size:clamp(1.55rem,2.8vw,2.25rem); }
+.zeus-page .zeus-designs figure img { background:#f7f8fb; aspect-ratio:5/3; object-fit:contain; padding:12px; }
+.zeus-page .zeus-gallery-intro { border-top:1px solid var(--rule); padding-top:26px; }
+.zeus-page .zeus-gallery { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px 22px; }
+.zeus-page .zeus-gallery img { aspect-ratio:4/3; object-fit:contain; padding:12px; background:#f7f8fb; }
+@media(max-width:780px) {
+ .zeus-page .zeus-mast,.zeus-page .zeus-overview,.zeus-page .zeus-feature { grid-template-columns:1fr; }
+ .zeus-page .zeus-mast { margin-bottom:32px; }
+ .zeus-page .zeus-overview { gap:8px; }
+ .zeus-page .zeus-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:490px) {
+ .zeus-page .zeus-designs { grid-template-columns:1fr; }
+ .zeus-page .zeus-gallery { gap:18px 12px; }
+}
